@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmic Horizons | Immersive Visual Gallery</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Explore Cosmic Horizons: a premium responsive image gallery presenting surreal fantasy worlds, deep space nebulas, and stunning nature. Implemented with smooth animations, categories, and an interactive lightbox.">
+  <meta name="keywords" content="image gallery, responsive gallery, lightbox, CSS grid, glassmorphism, space, fantasy, nature, portfolio, web design">
+  <meta name="author" content="Antigravity Designer">
+  
+  <!-- Style Sheets -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons (CDN) for premium look -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Background Ambient Glows -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- Header Section -->
+  <header class="header">
+    <div class="logo-area">
+      <div class="logo-glow"></div>
+      <h1 class="title">COSMIC <span class="accent">HORIZONS</span></h1>
+    </div>
+    <p class="tagline">An interactive showcase of fantasy landscapes, nature's wonders, and deep space nebulas.</p>
+    
+    <!-- Filter Controls (All, Space, Fantasy, Nature, and Wonders) -->
+    <div class="filter-container">
+      <button class="filter-btn active" data-filter="all" id="filter-all">
+        <i data-lucide="layout-grid"></i> All
+      </button>
+      <button class="filter-btn" data-filter="space" id="filter-space">
+        <i data-lucide="orbit"></i> Space
+      </button>
+      <button class="filter-btn" data-filter="fantasy" id="filter-fantasy">
+        <i data-lucide="sparkles"></i> Fantasy
+      </button>
+      <button class="filter-btn" data-filter="nature" id="filter-nature">
+        <i data-lucide="trees"></i> Nature
+      </button>
+      <button class="filter-btn" data-filter="wonders" id="filter-wonders">
+        <i data-lucide="landmark"></i> Wonders
+      </button>
+    </div>
+  </header>
+
+  <!-- Gallery Main Section -->
+  <main class="gallery-wrapper">
+    <div class="gallery-grid" id="gallery-grid">
+      
+      <!-- Card 1: Nebula (Local - Space) -->
+      <div class="gallery-card" data-category="space" data-index="0" id="card-0">
+        <div class="image-wrapper">
+          <div class="image-skeleton"></div>
+          <img src="images/cosmic_nebula.png" alt="Orion's Whisper" loading="lazy">
+        </div>
+        <div class="card-overlay">
+          <span class="card-tag">Space</span>
+          <h3 class="card-title">Orion's Whisper</h3>
+          <p class="card-desc">A majestic nebula glowing in deep purple and magenta dust clouds.</p>
+          <div class="expand-btn">
+            <i data-lucide="maximize-2"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Crystal Cave (Local - Fantasy) -->
+      <div class="gallery-card" data-category="fantasy" data-index="1" id="card-1">
+        <div class="image-wrapper">
+          <div class="image-skeleton"></div>
+          <img src="images/crystal_cave.png" alt="Subterranean Echoes" loading="lazy">
+        </div>
+        <div class="card-overlay">
+          <span class="card-tag">Fantasy</span>
+          <h3 class="card-title">Subterranean Echoes</h3>
+          <p class="card-desc">Massive sapphire and emerald crystals lighting a silent river.</p>
+          <div class="expand-btn">
+            <i data-lucide="maximize-2"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Cloud Castle (Local - Fantasy) -->
+      <div class="gallery-card" data-category="fantasy" data-index="2" id="card-2">
+        <div class="image-wrapper">
+          <div class="image-skeleton"></div>
+          <img src="images/cloud_castle.png" alt="Citadel of Dreams" loading="lazy">
+        </div>
+        <div class="card-overlay">
+          <span class="card-tag">Fantasy</span>
+          <h3 class="card-title">Citadel of Dreams</h3>
+          <p class="card-desc">A soaring marble palace resting upon sunset-lit clouds.</p>
+          <div class="expand-btn">
+            <i data-lucide="maximize-2"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Andromeda Cradle (Unsplash - Space) -->
+      <div class="gallery-card" data-category="space" data-index="3" id="card-3">
+        <div class="image-wrapper">
+          <div class="image-skeleton"></div>
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=80" alt="Andromeda Cradle" loading="lazy">
+        </div>
+        <div class="card-overlay">
+          <span class="card-tag">Space</span>
+          <h3 class="card-title">Andromeda Cradle</h3>
+          <p class="card-desc">A distant stellar nursery radiating intense light and cosmic gas.</p>
+          <div class="expand-btn">
+            <i data-lucide="maximize-2"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5: Eldritch Ruins (Unsplash - Fantasy) -->
+      <div class="gallery-card" data-category="fantasy" data-index="4" id="card-4">
+        <div class="image-wrapper">
+          <div class="image-skeleton"></div>
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80" alt="Eldritch Ruins" loading="lazy">
+        </div>
+        <div class="card-overlay">
+          <span class="card-tag">Fantasy</span>
+          <h3 class="card-title">Eldritch Ruins</h3>
+          <p class="card-desc">A mystical portal surrounded by ancient stone arches and golden fog.</p>
+          <div class="expand-btn">
+            <i data-lucide="maximize-2"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6: Solitude of Infinity (Unsplash - Space) -->
+      <div class="gallery-card" data-category="space" data-index="5" id="card-5">
+        <div class="image-wrapper">
+          <div class="image-skeleton"></div>
+          <img src="https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?auto=format&fit=crop&w=1200&q=80" alt="Solitude of Infinity" loading="lazy">
+        </div>
+        <div class="card-overlay">
+          <span class="card-tag">Space</span>
+          <h3 class="card-title">Solitude of Infinity</h3>
+          <p class="card-desc">A remote, blazing golden stellar nucleus surrounded by deep space dark matter.</p>
+          <div class="expand-btn">
+            <i data-lucide="maximize-2"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7: Bioluminescent Whispers (Local - Nature) -->
+      <div class="gallery-card" data-category="nature" data-index="6" id="card-6">
+        <div class="image-wrapper">
+          <div class="image-skeleton"></div>
+          <img src="images/mystic_forest.png" alt="Bioluminescent Whispers" loading="lazy">
+        </div>
+        <div class="card-overlay">
+          <span class="card-tag">Nature</span>
+          <h3 class="card-title">Bioluminescent Whispers</h3>
+          <p class="card-desc">Ancient trees surrounded by glowing spores and mysterious moss.</p>
+          <div class="expand-btn">
+            <i data-lucide="maximize-2"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8: Twilight Mirage (Local - Nature) -->
+      <div class="gallery-card" data-category="nature" data-index="7" id="card-7">
+        <div class="image-wrapper">
+          <div class="image-skeleton"></div>
+          <img src="images/desert_oasis.png" alt="Twilight Mirage" loading="lazy">
+        </div>
+        <div class="card-overlay">
+          <span class="card-tag">Nature</span>
+          <h3 class="card-title">Twilight Mirage</h3>
+          <p class="card-desc">A shimmering turquoise spring under twin celestial moons.</p>
+          <div class="expand-btn">
+            <i data-lucide="maximize-2"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 9: Celestial Dance (Unsplash - Nature) -->
+      <div class="gallery-card" data-category="nature" data-index="8" id="card-8">
+        <div class="image-wrapper">
+          <div class="image-skeleton"></div>
+          <img src="https://images.unsplash.com/photo-1579033461380-adb47c3eb938?auto=format&fit=crop&w=1200&q=80" alt="Celestial Dance" loading="lazy">
+        </div>
+        <div class="card-overlay">
+          <span class="card-tag">Nature</span>
+          <h3 class="card-title">Celestial Dance</h3>
+          <p class="card-desc">Vibrant curtains of green aurora borealis dancing over snow-capped peaks.</p>
+          <div class="expand-btn">
+            <i data-lucide="maximize-2"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 11: Neon Nocturne (Local - Fantasy) -->
+      <div class="gallery-card" data-category="fantasy" data-index="10" id="card-10">
+        <div class="image-wrapper">
+          <div class="image-skeleton"></div>
+          <img src="images/cyberpunk_street.png" alt="Neon Nocturne" loading="lazy">
+        </div>
+        <div class="card-overlay">
+          <span class="card-tag">Fantasy</span>
+          <h3 class="card-title">Neon Nocturne</h3>
+          <p class="card-desc">A vibrant cyberpunk street filled with holographic billboards and glowing rain-slicked paths.</p>
+          <div class="expand-btn">
+            <i data-lucide="maximize-2"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 12: Crown of India (Unsplash - World Wonders) -->
+      <div class="gallery-card" data-category="wonders" data-index="11" id="card-11">
+        <div class="image-wrapper">
+          <div class="image-skeleton"></div>
+          <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1200&q=80" alt="Crown of India" loading="lazy">
+        </div>
+        <div class="card-overlay">
+          <span class="card-tag">Wonders</span>
+          <h3 class="card-title">Crown of India</h3>
+          <p class="card-desc">The Taj Mahal glowing softly in morning mist, reflected perfectly in its quiet pools.</p>
+          <div class="expand-btn">
+            <i data-lucide="maximize-2"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 13: Echo of Empires (Unsplash - World Wonders) -->
+      <div class="gallery-card" data-category="wonders" data-index="12" id="card-12">
+        <div class="image-wrapper">
+          <div class="image-skeleton"></div>
+          <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1200&q=80" alt="Echo of Empires" loading="lazy">
+        </div>
+        <div class="card-overlay">
+          <span class="card-tag">Echo of Empires</span>
+          <h3 class="card-title">Echo of Empires</h3>
+          <p class="card-desc">The Colosseum of Rome basking in a warm golden twilight with historical grandeur.</p>
+          <div class="expand-btn">
+            <i data-lucide="maximize-2"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 14: Citadel of the Andes (Unsplash - World Wonders) -->
+      <div class="gallery-card" data-category="wonders" data-index="13" id="card-13">
+        <div class="image-wrapper">
+          <div class="image-skeleton"></div>
+          <img src="https://images.unsplash.com/photo-1497106636505-e4fd6e16d74c?auto=format&fit=crop&w=1200&q=80" alt="Citadel of the Andes" loading="lazy">
+        </div>
+        <div class="card-overlay">
+          <span class="card-tag">Wonders</span>
+          <h3 class="card-title">Citadel of the Andes</h3>
+          <p class="card-desc">Machu Picchu's ancient stone ruins overlooking the dramatic, cloud-swept valleys.</p>
+          <div class="expand-btn">
+            <i data-lucide="maximize-2"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 15: Guardians of Time (Unsplash - World Wonders) -->
+      <div class="gallery-card" data-category="wonders" data-index="14" id="card-14">
+        <div class="image-wrapper">
+          <div class="image-skeleton"></div>
+          <img src="https://images.unsplash.com/photo-1539650116574-8efeb43e2750?auto=format&fit=crop&w=1200&q=80" alt="Guardians of Time" loading="lazy">
+        </div>
+        <div class="card-overlay">
+          <span class="card-tag">Wonders</span>
+          <h3 class="card-title">Guardians of Time</h3>
+          <p class="card-desc">The towering pyramids of Giza standing silent against a blazing desert sky.</p>
+          <div class="expand-btn">
+            <i data-lucide="maximize-2"></i>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Lightbox Modal Section -->
+  <div id="lightbox" class="lightbox-modal" aria-hidden="true" role="dialog">
+    <!-- Close Button -->
+    <button class="lightbox-close" id="lightbox-close-btn" aria-label="Close Lightbox">
+      <i data-lucide="x"></i>
+    </button>
+
+    <!-- Navigation Buttons -->
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev-btn" aria-label="Previous Image">
+      <i data-lucide="chevron-left"></i>
+    </button>
+    
+    <button class="lightbox-nav lightbox-next" id="lightbox-next-btn" aria-label="Next Image">
+      <i data-lucide="chevron-right"></i>
+    </button>
+
+    <!-- Lightbox Main Container -->
+    <div class="lightbox-container">
+      <div class="lightbox-image-wrapper">
+        <div class="lightbox-spinner"></div>
+        <img id="lightbox-img" src="" alt="Lightbox Zoom View">
+      </div>
+      
+      <!-- Caption details -->
+      <div class="lightbox-caption">
+        <span class="lightbox-tag" id="lightbox-tag">Tag</span>
+        <h2 class="lightbox-title" id="lightbox-title">Title</h2>
+        <p class="lightbox-desc" id="lightbox-desc">Detailed image description goes here.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <p>&copy; 2026 Cosmic Horizons. Crafted for high-end aesthetic visual presentations.</p>
+  </footer>
+
+  <!-- Script Sheets -->
+  <script src="script.js"></script>
+</body>
+</html>
